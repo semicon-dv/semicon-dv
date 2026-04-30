@@ -1,4 +1,7 @@
-## Hi there 👋
+## welcome to semicon-dv ##
+Thank you for visiting!!
+This page/site is under construction.
+Date updated: 30-April-2026
 
 <!--
 **semicon-dv/semicon-dv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
